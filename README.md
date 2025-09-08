@@ -1,1 +1,1 @@
-# -CNN-LSTM architecture with self-excitation gate-
+# CNN-LSTM architecture with Self-excitation Gate.
