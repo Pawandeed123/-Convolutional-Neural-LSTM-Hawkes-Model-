@@ -1,1 +1,1 @@
-# -Convolutional-Neural-LSTM-Hawkes-Model-
+# -CNN-LSTM architecture with self-excitation gate-
